@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <Description>A minimal queue for the Ollama API: queues requests, runs one-at-a-time, exposes IsQueued/IsBusy and per-job status.</Description>
+    <PackageProjectUrl>https://github.com/WildGamma/OllamaRail</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/WildGamma/OllamaRail</RepositoryUrl>
+    <Authors>Martin</Authors>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="samples\**\*.cs" />
+    <None Include="samples\**\*" Exclude="samples\**\bin\**;samples\**\obj\**" />
+  </ItemGroup>
+</Project>
